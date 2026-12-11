@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MediaPipe model binaries (downloaded during setup; see README.md)
+*.task
+
+# Local assistant handoff notes
+CLAUDE.md
